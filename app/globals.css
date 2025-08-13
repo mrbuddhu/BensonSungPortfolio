@@ -24,6 +24,14 @@
     --input: 0 0% 89.8%;
     --ring: 0 0% 3.9%;
     --radius: 0.5rem;
+    
+    /* Custom light theme colors */
+    --zen-bg: 0 0% 100%;
+    --zen-fg: 0 0% 3.9%;
+    --zen-card: 0 0% 98%;
+    --zen-border: 0 0% 89.8%;
+    --zen-muted: 0 0% 96.1%;
+    --zen-accent: 0 0% 96.1%;
   }
 
   .dark {
@@ -46,7 +54,20 @@
     --border: 0 0% 14.9%;
     --input: 0 0% 14.9%;
     --ring: 0 0% 83.1%;
+    
+    /* Custom dark theme colors */
+    --zen-bg: 0 0% 4.3%;
+    --zen-fg: 0 0% 98%;
+    --zen-card: 0 0% 6.3%;
+    --zen-border: 0 0% 14.9%;
+    --zen-muted: 0 0% 14.9%;
+    --zen-accent: 0 0% 14.9%;
   }
+}
+
+/* Smooth theme transitions */
+* {
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
 }
 
 @layer base {
