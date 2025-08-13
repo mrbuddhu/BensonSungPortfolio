@@ -67,12 +67,19 @@ const values = [
 export default function PortfolioZenV0() {
   return (
     <div className="min-h-screen bg-[hsl(var(--zen-bg))] text-[hsl(var(--zen-fg))] antialiased">
-      {/* Top Nav */}
-      <header className="max-w-6xl mx-auto px-6 py-6 flex items-center justify-between">
-        <div className="flex items-center gap-2">
-          <Disc2 className="w-5 h-5" />
-          <span className="tracking-tight">Benson Sung — Buddhist Entrepreneur</span>
-        </div>
+             {/* Top Nav */}
+       <header className="max-w-6xl mx-auto px-6 py-6 flex items-center justify-between">
+         <div className="flex items-center gap-3">
+           <div className="relative">
+             <img 
+               src="https://media.contra.com/image/upload/w_100,h_100,q_auto:good,c_fill/q3m9vp2yos8h6xnbcejd.avif" 
+               alt="Benson Sung" 
+               className="w-10 h-10 rounded-full object-cover border border-[hsl(var(--zen-border))]"
+             />
+             <div className="absolute -bottom-1 -right-1 w-3 h-3 bg-green-500 rounded-full border-2 border-[hsl(var(--zen-bg))]"></div>
+           </div>
+           <span className="tracking-tight">Benson Sung — Buddhist Entrepreneur</span>
+         </div>
         <div className="hidden md:flex items-center gap-6 text-sm opacity-80">
           <a href="#work" className="hover:opacity-100">Ventures</a>
           <a href="#approach" className="hover:opacity-100">Philosophy</a>
@@ -117,26 +124,33 @@ export default function PortfolioZenV0() {
                  <span>Mindful Living</span>
                </div>
             </div>
-            <div className="relative h-56 md:h-72">
-              <motion.div
-                initial={{ scale: 0.9, opacity: 0 }}
-                animate={{ scale: 1, opacity: 1 }}
-                transition={{ duration: 1 }}
-                className="absolute inset-0 rounded-full border border-zinc-300/80 dark:border-zinc-700/80"
-              />
-              <motion.div
-                initial={{ pathLength: 0 }}
-                animate={{ pathLength: 1 }}
-                transition={{ duration: 2, ease: "easeInOut" }}
-                className="absolute inset-0 flex items-center justify-center"
-              >
-                {/* Enso circle via CSS */}
-                <div className="w-44 h-44 md:w-60 md:h-60 rounded-full border-2 border-zinc-400/60 dark:border-zinc-500/60 [mask-image:radial-gradient(circle,black_60%,transparent_61%)]" />
-              </motion.div>
-              <div className="absolute inset-0 flex items-center justify-center">
-                <span className="text-xs uppercase tracking-[0.2em] opacity-60">enso — imperfect yet complete</span>
-              </div>
-            </div>
+                         <div className="relative h-56 md:h-72">
+               <motion.div
+                 initial={{ scale: 0.9, opacity: 0 }}
+                 animate={{ scale: 1, opacity: 1 }}
+                 transition={{ duration: 1 }}
+                 className="absolute inset-0 rounded-full border border-zinc-300/80 dark:border-zinc-700/80"
+               />
+               <motion.div
+                 initial={{ pathLength: 0 }}
+                 animate={{ pathLength: 1 }}
+                 transition={{ duration: 2, ease: "easeInOut" }}
+                 className="absolute inset-0 flex items-center justify-center"
+               >
+                 {/* Profile image with enso overlay */}
+                 <div className="relative w-44 h-44 md:w-60 md:h-60">
+                   <img 
+                     src="https://media.contra.com/image/upload/w_100,h_100,q_auto:good,c_fill/q3m9vp2yos8h6xnbcejd.avif" 
+                     alt="Benson Sung" 
+                     className="w-full h-full rounded-full object-cover"
+                   />
+                   <div className="absolute inset-0 rounded-full border-2 border-zinc-400/60 dark:border-zinc-500/60 [mask-image:radial-gradient(circle,black_60%,transparent_61%)]" />
+                 </div>
+               </motion.div>
+               <div className="absolute inset-0 flex items-center justify-center">
+                 <span className="text-xs uppercase tracking-[0.2em] opacity-60">enso — imperfect yet complete</span>
+               </div>
+             </div>
           </div>
         </motion.div>
       </section>
